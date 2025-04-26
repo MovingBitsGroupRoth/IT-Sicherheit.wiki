@@ -1,4 +1,3 @@
-```markdown
 # NIS-2-Richtlinie
 
 Die **NIS-2-Richtlinie** (Richtlinie (EU) 2022/2555) ist eine EU-Richtlinie vom 14. Dezember 2022 zur Stärkung der Cybersicherheit von Netz- und Informationssystemen. Sie ersetzt die NIS-Richtlinie 2016/1148 und führt erweiterte Anforderungen an „wesentliche“ und „wichtige“ Einrichtungen in 18 Sektoren, einheitliche Meldepflichten sowie abgestufte Sanktionsmechanismen ein.
@@ -78,4 +77,3 @@ Die ursprüngliche NIS-Richtlinie legte erstmals verbindliche Mindestanforderung
 - [BSI: Informationen zu NIS-2 in Deutschland](https://www.bsi.bund.de/DE/Themen/Cyber-Sicherheit/Unternehmen-Institutionen/NIS2/nis2_node.html)  
 - [ENISA: NIS2-Informationsseite](https://www.enisa.europa.eu/topics/csirt-cert-services/nis-directive/nis2)  
 - [Europäische Kommission: Digitale Strategie – NIS2](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive)
-```
