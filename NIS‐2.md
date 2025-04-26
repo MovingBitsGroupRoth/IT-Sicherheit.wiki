@@ -9,7 +9,7 @@ Die **NIS-2-Richtlinie** (Richtlinie (EU) 2022/2555) ist eine Richtlinie des Eur
 2. [Anwendungsbereich](#anwendungsbereich)  
 3. [Kernanforderungen](#kernanforderungen)  
 4. [Meldepflichten](#meldepflichten)  
-5. [Sanktions und Durchsetzungsmechanismen](#sanktions-und-durchsetzungsmechanismen)  
+5. [Sanktions- und Durchsetzungsmechanismen](#sanktions-und-durchsetzungsmechanismen)  
 6. [Umsetzung in Deutschland](#umsetzung-in-deutschland)  
 7. [Kritik und Herausforderungen](#kritik-und-herausforderungen)  
 8. [Siehe auch](#siehe-auch)  
@@ -35,32 +35,32 @@ Einrichtungen im Anwendungsbereich müssen u. a.:
    - Benennung von CISO und Verantwortlichen für Informationssicherheit :contentReference[oaicite:8]{index=8}.  
    - Regelmäßige Cybersecurity-Schulungen für Leitungsorgane (Art. 20 Abs. 2).  
 3. **Lieferketten-Sicherheit**: Anforderungen an Sub- und Zulieferer verhängen (Art. 21 Abs. 3) :contentReference[oaicite:9]{index=9}.  
-4. **Business Continuity** und Wiederanlaufplanung sicherstellen.  
-5. **Teilnahme am Informationsaustausch** und Zusammenarbeit mit CSIRTs und der neuen EU-Kooperationsgruppe (Art. 11).
+4. **Business Continuity** und Wiederanlaufplanung.  
+5. **Teilnahme am Informationsaustausch** und Zusammenarbeit mit CSIRTs und der EU-Kooperationsgruppe (Art. 11).
 
 ## Meldepflichten  
 - **Erstwarnung** („Early Warning“) innerhalb von 24 Stunden nach Kenntnis eines signifikanten Vorfalls, mit erster Einschätzung möglicher böswilliger Ursachen und grenzüberschreitender Auswirkungen :contentReference[oaicite:10]{index=10}.  
-- **Zwischenbericht** (Incident Notification) binnen 72 Stunden, inkl. ausführlicher Bewertung von Schweregrad, Auswirkungen und technischen Indikatoren :contentReference[oaicite:11]{index=11}.  
-- **Abschluss- oder Fortschrittsbericht** spätestens einen Monat nach der Erstmeldung (sofern der Vorfall bis dahin noch andauert) :contentReference[oaicite:12]{index=12}.
+- **Zwischenbericht** (Incident Notification) binnen 72 Stunden, inkl. Bewertung von Schweregrad, Auswirkungen und technischen Indikatoren :contentReference[oaicite:11]{index=11}.  
+- **Abschluss- oder Fortschrittsbericht** spätestens einen Monat nach der Erstmeldung (bei andauerndem Vorfall) :contentReference[oaicite:12]{index=12}.
 
-## Sanktions und Durchsetzungsmechanismen  
+## Sanktions- und Durchsetzungsmechanismen  
 Mitgliedstaaten müssen leistungsfähige Aufsichtsbehörden einsetzen und abgestufte Sanktionen vorsehen, darunter:  
-- **Bußgelder** proportional zum weltweiten Jahresumsatz bei Pflichtverletzungen.  
+- **Bußgelder** proportional zum weltweiten Jahresumsatz.  
 - **Publizitätspflichten**: Öffentliche Nennung der Organisation und verantwortlicher Personen bei grober Fahrlässigkeit :contentReference[oaicite:13]{index=13}.  
-- **Persönliche Haftung** von Geschäftsleitern und zeitweilige Verwaltungspersonals-Verbote bei wiederholten Verstößen :contentReference[oaicite:14]{index=14}.
+- **Persönliche Haftung** von Geschäftsleitern und zeitweilige Verbote bei wiederholten Verstößen :contentReference[oaicite:14]{index=14}.
 
 ## Umsetzung in Deutschland  
-- **Nationales Gesetz**: „NIS-2-Umsetzungs- und Cybersicherheitsstärkungsgesetz (NIS2UmsuCG)“ soll bis Anfang 2025 in Kraft treten.  
-- **Zuständige Behörde**: Bundesamt für Sicherheit in der Informationstechnik (BSI) wird Aufsichtsbehörde für ca. 29 000 wesentliche und wichtige Einrichtungen :contentReference[oaicite:15]{index=15}.  
-- **Änderungen im BSIG**: Erweiterung der Regelungen für Meldepflichten, Risikomanagement und Aufsicht :contentReference[oaicite:16]{index=16}.  
-- **Frist**: EU-weit Umsetzung bis 17. Oktober 2024; nationale Verzögerung, Inkrafttreten jedoch bis Anfang 2025 geplant :contentReference[oaicite:17]{index=17}.
+- **Nationales Gesetz**: „NIS-2-Umsetzungs- und Cybersicherheitsstärkungsgesetz (NIS2UmsuCG)“ bis Anfang 2025.  
+- **Aufsichtsbehörde**: BSI betreut ca. 29 000 Einrichtungen :contentReference[oaicite:15]{index=15}.  
+- **BSIG-Änderungen**: Meldepflichten, Risikomanagement, Aufsicht :contentReference[oaicite:16]{index=16}.  
+- **Umsetzungsfrist**: EU-weit bis 17. Oktober 2024; national vorauss. Anfang 2025 :contentReference[oaicite:17]{index=17}.
 
 ## Kritik und Herausforderungen  
 - **Uneinheitliche EU-Umsetzung** erschwert grenzüberschreitende Compliance :contentReference[oaicite:18]{index=18}.  
 - **Verzögerte nationale Umsetzung** führt zu Rechtsunsicherheit und Wettbewerbsnachteilen :contentReference[oaicite:19]{index=19}.  
-- **Ausnahmen für Behörden** stoßen auf Widerspruch, da der öffentliche Sektor weitgehend unberührt bleibt :contentReference[oaicite:20]{index=20}.  
-- **Geringe Awareness** bei Mittelständlern: Rund 36 % der Entscheider hatten im letzten Jahr nie von NIS-2 gehört :contentReference[oaicite:21]{index=21}.  
-- **Administrative Last** für KMU: Umfangreiche Dokumentations- und Meldepflichten bereits ab 50 Mitarbeitern.
+- **Ausnahmen für Behörden** bleiben umstritten :contentReference[oaicite:20]{index=20}.  
+- **Geringe Awareness**: 36 % der KMU-Entscheider kannten NIS-2 bisher nicht :contentReference[oaicite:21]{index=21}.  
+- **Administrative Last** bereits ab 50 Mitarbeitern.
 
 ## Siehe auch  
 - NIS-Richtlinie (EU) 2016/1148  
@@ -69,15 +69,13 @@ Mitgliedstaaten müssen leistungsfähige Aufsichtsbehörden einsetzen und abgest
 - BSI-Gesetz (BSIG)
 
 ## Literatur  
-- Richtlinie (EU) 2022/2555 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 :contentReference[oaicite:22]{index=22}  
-- EPRS-Briefing: *The NIS2 Directive*, European Parliamentary Research Service, Feb. 2023 :contentReference[oaicite:23]{index=23}  
+- Richtlinie (EU) 2022/2555 vom 14. Dezember 2022 :contentReference[oaicite:22]{index=22}  
+- EPRS-Briefing: *The NIS2 Directive*, Feb. 2023 :contentReference[oaicite:23]{index=23}  
 - ENISA: *Network and Information Systems Directive 2 (NIS2)* :contentReference[oaicite:24]{index=24}  
-- BSI: *Umsetzung der NIS-2-Richtlinie für die regulierte Wirtschaft* :contentReference[oaicite:25]{index=25}  
+- BSI: *Umsetzung der NIS-2-Richtlinie* :contentReference[oaicite:25]{index=25}  
 
 ## Weblinks  
-- **EUR-Lex**: Volltext der Richtlinie (EU) 2022/2555  
-- **BSI**: NIS-2-regulierte Unternehmen in Deutschland  
-- **ENISA**: Informationsseite zur NIS-2 Directive  
-- **Europäische Kommission**: Digital Strategy – NIS-2 Directive  
-
-*Dieser Artikel basiert auf öffentlich zugänglichen EU-Dokumenten, offiziellen Stellungnahmen des BSI sowie Analysen von Fachpublikationen.*  
+- **EUR-Lex**: Volltext der Richtlinie  
+- **BSI**: NIS-2-regulierte Unternehmen  
+- **ENISA**: NIS2-Informationsseite  
+- **Europäische Kommission**: Digital Strategy – NIS2  
