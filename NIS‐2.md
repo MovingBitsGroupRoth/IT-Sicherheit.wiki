@@ -1,6 +1,10 @@
-Die **NIS-2-Richtlinie** (Richtlinie (EU) 2022/2555) ist eine Richtlinie des Europäischen Parlaments und des Rates vom 14. Dezember 2022 zur Stärkung der Cybersicherheit von Netz- und Informationssystemen in der Europäischen Union. Sie ersetzt die erste NIS-Richtlinie (2016/1148) und führt erweiterte Anforderungen an “wesentliche” (essential) und “wichtige” (important) Einrichtungen in 18 Sektoren, einheitliche Meldepflichten bei Sicherheitsvorfällen sowie abgestufte Durchsetzungs- und Sanktionsmechanismen ein  ([[Publications Office](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32022L2555)](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32022L2555), [[NIS2 Directive: new rules on cybersecurity of network and ...](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive?utm_source=chatgpt.com)](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive?utm_source=chatgpt.com)).
+# NIS-2-Richtlinie  
 
-## Inhaltsverzeichnis
+Die **NIS-2-Richtlinie** (Richtlinie (EU) 2022/2555) ist eine Richtlinie des Europäischen Parlaments und des Rates vom 14. Dezember 2022 zur Stärkung der Cybersicherheit von Netz- und Informationssystemen in der Europäischen Union. Sie ersetzt die erste NIS-Richtlinie (2016/1148) und führt erweiterte Anforderungen an „wesentliche“ (essential) und „wichtige“ (important) Einrichtungen in 18 Sektoren, einheitliche Meldepflichten bei Sicherheitsvorfällen sowie abgestufte Durchsetzungs- und Sanktionsmechanismen ein .
+
+---
+
+## Inhaltsverzeichnis  
 1. [[Hintergrund und Zielsetzung](https://chatgpt.com/g/g-p-680cdbb28508819198f0a3e36d560501-it-sicherheit/c/680cdbec-953c-8009-9b19-e0955e377b72#hintergrund-und-zielsetzung)](#hintergrund-und-zielsetzung)  
 2. [[Anwendungsbereich](https://chatgpt.com/g/g-p-680cdbb28508819198f0a3e36d560501-it-sicherheit/c/680cdbec-953c-8009-9b19-e0955e377b72#anwendungsbereich)](#anwendungsbereich)  
 3. [[Kernanforderungen](https://chatgpt.com/g/g-p-680cdbb28508819198f0a3e36d560501-it-sicherheit/c/680cdbec-953c-8009-9b19-e0955e377b72#kernanforderungen)](#kernanforderungen)  
@@ -15,65 +19,65 @@ Die **NIS-2-Richtlinie** (Richtlinie (EU) 2022/2555) ist eine Richtlinie des Eur
 ---
 
 ## Hintergrund und Zielsetzung  
-Die ursprüngliche NIS-Richtlinie (2016/1148) legte erstmals EU-weit verbindliche Mindestanforderungen an die Sicherheit von Netz- und Informationssystemen in kritischen Sektoren fest. Eine Evaluierung zeigte jedoch eine starke Fragmentierung der Umsetzung in den Mitgliedstaaten sowie Lücken angesichts wachsender Cyberbedrohungen  ([[Publications Office](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32022L2555)](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32022L2555), [[NIS2 Directive: new rules on cybersecurity of network and ...](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive?utm_source=chatgpt.com)](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive?utm_source=chatgpt.com)). Vor diesem Hintergrund wurde die NIS-2-Richtlinie am 14. Dezember 2022 verabschiedet, um ein hohes und einheitliches Cybersicherheitsniveau im Binnenmarkt sicherzustellen, die Zahl der betroffenen Einrichtungen zu erhöhen und Melde- wie Durchsetzungsprozesse zu harmonisieren  ([[[PDF] NIS-2-Richtlinie - EUR-Lex.europa.eu.](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32022L2555&utm_source=chatgpt.com)](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32022L2555&utm_source=chatgpt.com), [[Publications Office](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32022L2555)](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32022L2555)).
+Die ursprüngliche NIS-Richtlinie (2016/1148) legte erstmals EU-weit verbindliche Mindestanforderungen an die Sicherheit von Netz- und Informationssystemen in kritischen Sektoren fest. Eine Evaluierung zeigte jedoch eine starke Fragmentierung der Umsetzung in den Mitgliedstaaten sowie Lücken angesichts wachsender Cyberbedrohungen . Vor diesem Hintergrund wurde die NIS-2-Richtlinie am 14. Dezember 2022 verabschiedet, um ein hohes und einheitliches Cybersicherheitsniveau im Binnenmarkt sicherzustellen, die Zahl der betroffenen Einrichtungen zu erhöhen und Melde- wie Durchsetzungsprozesse zu harmonisieren .
 
 ## Anwendungsbereich  
-- **Sektoren**: Energie, Verkehr, Gesundheitswesen, Finanzmarkt, Trinkwasser, digitale Infrastrukturen, öffentlicher Verwaltung u. a. (insgesamt 18)  ([[Network and Information Systems Directive 2 (NIS2) - ENISA](https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/network-and-information-systems-directive-2-nis2?utm_source=chatgpt.com)](https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/network-and-information-systems-directive-2-nis2?utm_source=chatgpt.com)).  
+- **Sektoren**: Energie, Verkehr, Gesundheitswesen, Finanzmarkt, Trinkwasser, digitale Infrastrukturen, öffentliche Verwaltung u. a. (insgesamt 18) .  
 - **Einrichtungskategorien**:  
-  - *Wesentliche Einrichtungen* (essential entities): Große Unternehmen (> 250 Mitarbeiter oder Jahresumsatz > 50 Mio. €) in Annex I  ([[[PDF] CYBER REPORTING STACK: NAVIGATING THE EU ... - FERMA](https://www.ferma.eu/app/uploads/2024/10/CYBER-REPORTING-STACK-NAVIGATING-THE-EU-REQUIREMENTS-web-1.pdf?utm_source=chatgpt.com)](https://www.ferma.eu/app/uploads/2024/10/CYBER-REPORTING-STACK-NAVIGATING-THE-EU-REQUIREMENTS-web-1.pdf?utm_source=chatgpt.com)).  
-  - *Wichtige Einrichtungen* (important entities): Mittelständler und spezielle digitale Dienste in Annex II bei Überschreiten von Schwellenwerten  ([[[PDF] CYBER REPORTING STACK: NAVIGATING THE EU ... - FERMA](https://www.ferma.eu/app/uploads/2024/10/CYBER-REPORTING-STACK-NAVIGATING-THE-EU-REQUIREMENTS-web-1.pdf?utm_source=chatgpt.com)](https://www.ferma.eu/app/uploads/2024/10/CYBER-REPORTING-STACK-NAVIGATING-THE-EU-REQUIREMENTS-web-1.pdf?utm_source=chatgpt.com)).  
-- **Ausnahmen**: Einrichtungen der öffentlichen Verwaltung im Bereich nationale Sicherheit, Verteidigung und Strafverfolgung (teilweise) sowie diplomatische Vertretungen  ([[Publications Office](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32022L2555)](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32022L2555)).
+  - *Wesentliche Einrichtungen* (essential entities): Große Unternehmen (> 250 Mitarbeiter oder Jahresumsatz > 50 Mio. €) in Anhang I .  
+  - *Wichtige Einrichtungen* (important entities): Mittelständler und spezielle digitale Dienste in Anhang II bei Überschreiten von Schwellenwerten .  
+- **Ausnahmen**: Einrichtungen der öffentlichen Verwaltung im Bereich nationale Sicherheit, Verteidigung und Strafverfolgung (teilweise) sowie diplomatische Vertretungen .
 
 ## Kernanforderungen  
 Einrichtungen im Anwendungsbereich müssen u. a.:  
-1. **Risiko- und Asset-Management** implementieren (Artikel 21): Kontinuierliche Bedrohungsanalyse, technische und organisatorische Maßnahmen gemäß Stand der Technik  ([[[PDF] Network & Information Security Directive (NIS2) - KPMG International](https://assets.kpmg.com/content/dam/kpmg/pl/pdf/2023/10/kpmg-network-and-information-security-directive-nis2.pdf?utm_source=chatgpt.com)](https://assets.kpmg.com/content/dam/kpmg/pl/pdf/2023/10/kpmg-network-and-information-security-directive-nis2.pdf?utm_source=chatgpt.com)).  
+1. **Risiko- und Asset-Management** implementieren (Art. 21): Kontinuierliche Bedrohungsanalyse, technische und organisatorische Maßnahmen gemäß Stand der Technik .  
 2. **Governance-Pflichten** erfüllen:  
-   - Benennung von CISO und Verantwortlichen für Informationssicherheit  ([[FAQ zu NIS-2 - BSI - Bund.de](https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-FAQ/FAQ-zu-NIS-2_node.html?utm_source=chatgpt.com)](https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-FAQ/FAQ-zu-NIS-2_node.html?utm_source=chatgpt.com)).  
+   - Benennung von CISO und Verantwortlichen für Informationssicherheit .  
    - Regelmäßige Cybersecurity-Schulungen für Leitungsorgane (Art. 20 Abs. 2).  
-3. **Lieferketten-Sicherheit**: Anforderungen an Sub- und Zulieferer verhängen (Art. 21 Abs. 3)  ([[FAQ zu NIS-2 - BSI - Bund.de](https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-FAQ/FAQ-zu-NIS-2_node.html?utm_source=chatgpt.com)](https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-FAQ/FAQ-zu-NIS-2_node.html?utm_source=chatgpt.com)).  
+3. **Lieferketten-Sicherheit**: Anforderungen an Sub- und Zulieferer verhängen (Art. 21 Abs. 3) .  
 4. **Business Continuity** und Wiederanlaufplanung sicherstellen.  
 5. **Teilnahme am Informationsaustausch** und Zusammenarbeit mit CSIRTs und der neuen EU-Kooperationsgruppe (Art. 11).
 
 ## Meldepflichten  
-- **Erstwarnung** („Early Warning“) innerhalb von 24 Stunden nach Kenntnis eines signifikanten Vorfalls, mit erster Einschätzung möglicher böswilliger Ursachen und grenzüberschreitender Auswirkungen  ([[[PDF] Directive (EU) 2022/2555 - Publications Office - European Union](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32022L2555&utm_source=chatgpt.com)](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32022L2555&utm_source=chatgpt.com), [[Die NIS2-Richtlinie kommt – was heißt das für euch? - Splunk](https://www.splunk.com/de_de/blog/security/die-nis2-richtlinie-kommt-bald-was-heisst-das.html?utm_source=chatgpt.com)](https://www.splunk.com/de_de/blog/security/die-nis2-richtlinie-kommt-bald-was-heisst-das.html?utm_source=chatgpt.com)).  
-- **Zwischenbericht** (Incident Notification) binnen 72 Stunden, inkl. ausführlicher Bewertung von Schweregrad, Auswirkungen und technischen Indikatoren  ([[[PDF] Directive (EU) 2022/2555 - Publications Office - European Union](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32022L2555&utm_source=chatgpt.com)](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32022L2555&utm_source=chatgpt.com), [[[PDF] Commission Guidelines on the application of Article 4 (1) and (2) of ...](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52023XC0918%2801%29&utm_source=chatgpt.com)](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52023XC0918%2801%29&utm_source=chatgpt.com)).  
-- **Abschluss- oder Fortschrittsbericht** spätestens einen Monat nach der Erstmeldung (sofern der Vorfall bis dahin noch andauert)  ([[[PDF] Commission Guidelines on the application of Article 4 (1) and (2) of ...](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52023XC0918%2801%29&utm_source=chatgpt.com)](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52023XC0918%2801%29&utm_source=chatgpt.com)).
+- **Erstwarnung** („Early Warning“) innerhalb von 24 Stunden nach Kenntnis eines signifikanten Vorfalls, mit erster Einschätzung möglicher böswilliger Ursachen und grenzüberschreitender Auswirkungen .  
+- **Zwischenbericht** (Incident Notification) binnen 72 Stunden, inkl. ausführlicher Bewertung von Schweregrad, Auswirkungen und technischen Indikatoren .  
+- **Abschluss- oder Fortschrittsbericht** spätestens einen Monat nach der Erstmeldung (sofern der Vorfall bis dahin noch andauert) .
 
 ## Sanktions- und Durchsetzungsmechanismen  
-Mitgliedstaaten müssen leistungsfähige Aufsichtsbehörden einsetzen und sind angehalten, abgestufte Sanktionen vorzusehen. Dazu gehören:  
+Mitgliedstaaten müssen leistungsfähige Aufsichtsbehörden einsetzen und abgestufte Sanktionen vorsehen, darunter:  
 - **Bußgelder** proportional zum weltweiten Jahresumsatz bei Pflichtverletzungen.  
-- **Publizitätspflichten**: Verpflichtung zur öffentlichen Nennung von Organisationen und verantwortlichen Personen bei grober Fahrlässigkeit  ([[NIS2 Fines & Consequences | Huge Penalties for Violations](https://nis2directive.eu/nis2-fines/?utm_source=chatgpt.com)](https://nis2directive.eu/nis2-fines/?utm_source=chatgpt.com)).  
-- **Persönliche Haftung** von Geschäftsleitern und zeitweilige Verwaltungspersonals-Verbote (essentielle Einrichtungen) bei wiederholten Verstößen  ([[NIS2 Fines & Consequences | Huge Penalties for Violations](https://nis2directive.eu/nis2-fines/?utm_source=chatgpt.com)](https://nis2directive.eu/nis2-fines/?utm_source=chatgpt.com)).
+- **Publizitätspflichten**: Öffentliche Nennung der Organisation und verantwortlicher Personen bei grober Fahrlässigkeit .  
+- **Persönliche Haftung** von Geschäftsleitern und zeitweilige Verwaltungspersonals-Verbote bei wiederholten Verstößen .
 
 ## Umsetzung in Deutschland  
-- **Nationales Gesetz**: „NIS-2-Umsetzungs- und Cyber­sicherheits­stärkungsgesetz (NIS2UmsuCG)“ soll bis Anfang 2025 in Kraft treten.  
-- **Zuständige Behörde**: Bundesamt für Sicherheit in der Informationstechnik (BSI) wird Aufsichtsbehörde für ca. 29 000 wesentliche und wichtige Einrichtungen  ([[Umsetzung der NIS-2-Richtlinie für die regulierte Wirtschaft - BSI](https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/nis-2-regulierte-unternehmen_node.html?utm_source=chatgpt.com)](https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/nis-2-regulierte-unternehmen_node.html?utm_source=chatgpt.com), [[Das NIS2-Umsetzungsgesetz NIS2UmsuCG - OpenKRITIS](https://www.openkritis.de/it-sicherheitsgesetz/nis2-umsetzung-gesetz-cybersicherheit.html?utm_source=chatgpt.com)](https://www.openkritis.de/it-sicherheitsgesetz/nis2-umsetzung-gesetz-cybersicherheit.html?utm_source=chatgpt.com)).  
-- **Änderungen im BSIG**: Erweiterung der Regelungen für Meldepflichten, Risikomanagement und Aufsicht  ([[[PDF] Entwurf eines Gesetzes zur Umsetzung der NIS-2-Richtlinie und zur ...](https://www.bmi.bund.de/SharedDocs/gesetzgebungsverfahren/DE/Downloads/referentenentwuerfe/CI1/NIS-2-RefE.pdf?__blob=publicationFile&v=7&utm_source=chatgpt.com)](https://www.bmi.bund.de/SharedDocs/gesetzgebungsverfahren/DE/Downloads/referentenentwuerfe/CI1/NIS-2-RefE.pdf?__blob=publicationFile&v=7&utm_source=chatgpt.com)).  
-- **Frist**: EU-weit Umsetzung bis 17. Oktober 2024; national liegt Verzögerung vor, inkrafttreten jedoch bis Anfang 2025 geplant  ([[EU NIS 2 Direktive: Cybersecurity in Kritischen Infrastrukturen](https://www.openkritis.de/eu/eu-nis-2-direktive-kritis.html?utm_source=chatgpt.com)](https://www.openkritis.de/eu/eu-nis-2-direktive-kritis.html?utm_source=chatgpt.com), [[NIS-2: Alles Wissenswerte zur neuen Richtlinie - PwC Deutschland](https://www.pwc.de/de/cyber-security/europaeische-nis-2-richtlinie-implikationen-fuer-unternehmen-und-institutionen.html?utm_source=chatgpt.com)](https://www.pwc.de/de/cyber-security/europaeische-nis-2-richtlinie-implikationen-fuer-unternehmen-und-institutionen.html?utm_source=chatgpt.com)).  
+- **Nationales Gesetz**: „NIS-2-Umsetzungs- und Cybersicherheitsstärkungsgesetz (NIS2UmsuCG)“ soll bis Anfang 2025 in Kraft treten.  
+- **Zuständige Behörde**: Bundesamt für Sicherheit in der Informationstechnik (BSI) wird Aufsichtsbehörde für ca. 29 000 wesentliche und wichtige Einrichtungen .  
+- **Änderungen im BSIG**: Erweiterung der Regelungen für Meldepflichten, Risikomanagement und Aufsicht .  
+- **Frist**: EU-weit Umsetzung bis 17. Oktober 2024; nationale Verzögerung, Inkrafttreten jedoch bis Anfang 2025 geplant .
 
 ## Kritik und Herausforderungen  
-- **Uneinheitliche EU-Umsetzung** erschwert grenzüberschreitende Compliance  ([[Expertenkritik an geplanter Umsetzung der NIS-2-Richtlinie](https://www.bundestag.de/dokumente/textarchiv/2024/kw45-pa-inneres-cyber-1026336?utm_source=chatgpt.com)](https://www.bundestag.de/dokumente/textarchiv/2024/kw45-pa-inneres-cyber-1026336?utm_source=chatgpt.com)).  
-- **Verzögerte nationale Umsetzung** führt zu Rechtsunsicherheit und Wettbewerbsnachteilen  ([[Umsetzung der NIS2-Richtlinie: Gesetz für IT-Krisenfälle in der Kritik](https://netzpolitik.org/2024/umsetzung-der-nis2-richtlinie-gesetz-fuer-it-krisenfaelle-in-der-kritik/?utm_source=chatgpt.com)](https://netzpolitik.org/2024/umsetzung-der-nis2-richtlinie-gesetz-fuer-it-krisenfaelle-in-der-kritik/?utm_source=chatgpt.com)).  
-- **Ausnahmen für Behörden** stoßen auf Widerspruch bei Sachverständigen, da öffentlicher Sektor weitgehend unberührt bleibt  ([[NIS-2-Ausnahmen für Behörden in der Kritik](https://www.behoerden-spiegel.de/2024/11/05/nis-2-ausnahmen-fuer-behoerden-in-der-kritik/?utm_source=chatgpt.com)](https://www.behoerden-spiegel.de/2024/11/05/nis-2-ausnahmen-fuer-behoerden-in-der-kritik/?utm_source=chatgpt.com)).  
-- **Geringe Awareness** bei mittelständischen Unternehmen – rund 36 % der Entscheider hatten im letzten Jahr nie von NIS-2 gehört  ([[Deutsche Unternehmen sind nicht auf NIS-2 vorbereitet - Security](https://www.connect-professional.de/security/deutsche-unternehmen-sind-nicht-auf-nis-2-vorbereitet.330043.html?utm_source=chatgpt.com)](https://www.connect-professional.de/security/deutsche-unternehmen-sind-nicht-auf-nis-2-vorbereitet.330043.html?utm_source=chatgpt.com)).  
-- **Administrative Last** für KMU: Umfangreiche Dokumentations- und Meldepflichten gelten teilweise bereits für Unternehmen ab 50 Mitarbeitern.  
+- **Uneinheitliche EU-Umsetzung** erschwert grenzüberschreitende Compliance .  
+- **Verzögerte nationale Umsetzung** führt zu Rechtsunsicherheit und Wettbewerbsnachteilen .  
+- **Ausnahmen für Behörden** stoßen auf Widerspruch, da der öffentliche Sektor weitgehend unberührt bleibt .  
+- **Geringe Awareness** bei Mittelständlern: Rund 36 % der Entscheider hatten im letzten Jahr nie von NIS-2 gehört .  
+- **Administrative Last** für KMU: Umfangreiche Dokumentations- und Meldepflichten bereits ab 50 Mitarbeitern.
 
 ## Siehe auch  
 - NIS-Richtlinie (EU) 2016/1148  
 - EU-Digitalstrategie  
 - DORA (Digital Operational Resilience Act)  
-- BSI-Gesetz (BSIG)  
+- BSI-Gesetz (BSIG)
 
 ## Literatur  
-- Richtlinie (EU) 2022/2555 des Europäischen Parlaments und des Rates vom 14. Dezember 2022  ([[Publications Office](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32022L2555)](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32022L2555))  
-- EPRS-Briefing: *The NIS2 Directive*, European Parliamentary Research Service, Feb. 2023  ([[[PDF] The NIS2 Directive - European Parliament](https://www.europarl.europa.eu/RegData/etudes/BRIE/2021/689333/EPRS_BRI%282021%29689333_EN.pdf?utm_source=chatgpt.com)](https://www.europarl.europa.eu/RegData/etudes/BRIE/2021/689333/EPRS_BRI%282021%29689333_EN.pdf?utm_source=chatgpt.com))  
-- ENISA: *Network and Information Systems Directive 2 (NIS2)*  ([[Network and Information Systems Directive 2 (NIS2) - ENISA](https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/network-and-information-systems-directive-2-nis2?utm_source=chatgpt.com)](https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/network-and-information-systems-directive-2-nis2?utm_source=chatgpt.com))  
-- BSI: *Umsetzung der NIS-2-Richtlinie für die regulierte Wirtschaft*  ([[Umsetzung der NIS-2-Richtlinie für die regulierte Wirtschaft - BSI](https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/nis-2-regulierte-unternehmen_node.html?utm_source=chatgpt.com)](https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/nis-2-regulierte-unternehmen_node.html?utm_source=chatgpt.com))  
+- Richtlinie (EU) 2022/2555 des Europäischen Parlaments und des Rates vom 14. Dezember 2022   
+- EPRS-Briefing: *The NIS2 Directive*, European Parliamentary Research Service, Feb. 2023   
+- ENISA: *Network and Information Systems Directive 2 (NIS2)*   
+- BSI: *Umsetzung der NIS-2-Richtlinie für die regulierte Wirtschaft*   
 
 ## Weblinks  
 - **EUR-Lex**: Volltext der Richtlinie (EU) 2022/2555  
 - **BSI**: NIS-2-regulierte Unternehmen in Deutschland  
-- **ENISA**: Informationsseite zur NIS2 Directive  
-- **Europäische Kommission**: Digital Strategy – NIS2 Directive  
+- **ENISA**: Informationsseite zur NIS-2 Directive  
+- **Europäische Kommission**: Digital Strategy – NIS-2 Directive  
 
 *Dieser Artikel basiert auf öffentlich zugänglichen EU-Dokumenten, offiziellen Stellungnahmen des BSI sowie Analysen von Fachpublikationen.*
