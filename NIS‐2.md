@@ -5,7 +5,7 @@ Die **NIS-2-Richtlinie** (Richtlinie (EU) 2022/2555) ist eine Richtlinie des Eur
 ---
 
 ## Inhaltsverzeichnis  
-1. [Hintergrund und Zielsetzung](https://chatgpt.com/g/g-p-680cdbb28508819198f0a3e36d560501-it-sicherheit/c/680cdbec-953c-8009-9b19-e0955e377b72#hintergrund-und-zielsetzung)](#hintergrund-und-zielsetzung)  
+1. [Hintergrund und Zielsetzung](https://chatgpt.com/g/g-p-680cdbb28508819198f0a3e36d560501-it-sicherheit/c/680cdbec-953c-8009-9b19-e0955e377b72#hintergrund-und-zielsetzung)(#hintergrund-und-zielsetzung)  
 2. [[Anwendungsbereich](https://chatgpt.com/g/g-p-680cdbb28508819198f0a3e36d560501-it-sicherheit/c/680cdbec-953c-8009-9b19-e0955e377b72#anwendungsbereich)](#anwendungsbereich)  
 3. [[Kernanforderungen](https://chatgpt.com/g/g-p-680cdbb28508819198f0a3e36d560501-it-sicherheit/c/680cdbec-953c-8009-9b19-e0955e377b72#kernanforderungen)](#kernanforderungen)  
 4. [[Meldepflichten](https://chatgpt.com/g/g-p-680cdbb28508819198f0a3e36d560501-it-sicherheit/c/680cdbec-953c-8009-9b19-e0955e377b72#meldepflichten)](#meldepflichten)  
