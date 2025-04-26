@@ -60,10 +60,6 @@ Die ursprüngliche NIS-Richtlinie legte erstmals verbindliche Mindestanforderung
 - **Geringe Awareness**: 36 % der KMU-Entscheider kannten NIS-2 bis dato nicht :contentReference[oaicite:20]{index=20}.  
 - **Administrative Last** bereits bei 50 Mitarbeitenden.
 
-# NIS-2-Richtlinie
-
-… (Text unverändert) …
-
 ## Siehe auch
 - [NIS-Richtlinie (EU) 2016/1148](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016L1148)  
 - [EU-Digitale Strategie](https://digital-strategy.ec.europa.eu/de)  
